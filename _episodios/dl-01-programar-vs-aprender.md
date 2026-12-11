@@ -11,6 +11,9 @@ highlight: gato
 gancho: ¿Cómo le explicas a una computadora, con reglas, qué es un gato?
 concepto: En vez de escribir las reglas, le das datos y respuestas y la máquina descubre las reglas.
 date: 2026-11-30 13:00:00 -0600
+youtube_id: iVZxWwq-i_A
+links:
+  youtube: https://youtube.com/shorts/iVZxWwq-i_A
 image: /assets/img/ep/dl-01-programar-vs-aprender.jpg
 fuentes:
 - cite: Chollet (2021)

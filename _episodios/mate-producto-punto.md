@@ -11,6 +11,9 @@ highlight: punto
 gancho: La operación que hace cada neurona la aprendiste en la prepa.
 concepto: Multiplicar entrada por peso y sumar mide qué tanto se parecen dos vectores; es lo que hace cada neurona.
 date: 2026-12-04 17:00:00 -0600
+youtube_id: pPlQnO5zOCE
+links:
+  youtube: https://youtube.com/shorts/pPlQnO5zOCE
 image: /assets/img/ep/mate-producto-punto.jpg
 fuentes:
 - cite: Goodfellow et al. (2016)

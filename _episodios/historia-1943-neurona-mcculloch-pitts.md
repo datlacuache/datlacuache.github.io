@@ -11,6 +11,9 @@ highlight: primero?
 gancho: '¿Qué llegó primero: la neurona artificial o la computadora?'
 concepto: En 1943 McCulloch y Pitts describieron la neurona como una compuerta lógica de todo o nada; en 1945 von Neumann describió los circuitos de su computadora con esas neuronas.
 date: 2026-12-09 13:00:00 -0600
+youtube_id: pHjmeylSc74
+links:
+  youtube: https://youtube.com/shorts/pHjmeylSc74
 image: /assets/img/ep/historia-1943-neurona-mcculloch-pitts.jpg
 fuentes:
 - cite: McCulloch y Pitts (1943)

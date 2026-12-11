@@ -11,6 +11,9 @@ highlight: neurona?
 gancho: ¿Qué hace, exactamente, una neurona artificial?
 concepto: 'Una neurona es una suma ponderada más una decisión: z = Σ wᵢxᵢ + b, y luego f(z). Lo que aprende son los pesos y el sesgo.'
 date: 2026-12-07 13:00:00 -0600
+youtube_id: 9pTxWgtWbTs
+links:
+  youtube: https://youtube.com/shorts/9pTxWgtWbTs
 image: /assets/img/ep/dl-02-neurona-artificial.jpg
 fuentes:
 - cite: McCulloch y Pitts (1943)

@@ -11,6 +11,9 @@ highlight: tu cerebro?
 gancho: ¿Cuántas capas de red neuronal hacen falta para imitar una sola neurona real?
 concepto: La neurona artificial se inspiró en la biológica, pero es una caricatura; imitar una sola neurona de corteza pide una red de 5–8 capas y el cerebro no aprende con backpropagation tal cual.
 date: 2026-12-02 13:00:00 -0600
+youtube_id: iOKjnibfGGQ
+links:
+  youtube: https://youtube.com/shorts/iOKjnibfGGQ
 image: /assets/img/ep/mito-redes-como-cerebro.jpg
 fuentes:
 - cite: Goodfellow et al. (2016)
