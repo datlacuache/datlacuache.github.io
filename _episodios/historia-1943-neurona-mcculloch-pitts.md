@@ -32,6 +32,7 @@ fuentes:
   ref: IEEE Computer Society. Walter Pitts. Computer Pioneers.
   url: https://history.computer.org/pioneers/pitts.html
 anterior: dl-02-neurona-artificial
+siguiente: dl-03-voy-al-cine
 ---
 
 ¿Qué llegó primero: la neurona artificial o la computadora?
