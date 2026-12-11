@@ -1,0 +1,76 @@
+# generado: dtc web: no lo edites a mano
+- cite: Beniaguev et al. (2021)
+  ref: Beniaguev, D., Segev, I. y London, M. (2021). Single cortical neurons as deep artificial neural networks. Neuron, 109(17), 2727–2739.
+  url: https://doi.org/10.1016/j.neuron.2021.07.002
+  episodios:
+  - mito-redes-como-cerebro
+- cite: Chollet (2021)
+  ref: 'Chollet, F. (2021). Deep Learning with Python (2.ª ed.), cap. 1 (fig. 1.2: "Machine learning: a new programming paradigm"). Manning.'
+  url: https://livebook.manning.com/book/deep-learning-with-python/chapter-1/
+  episodios:
+  - dl-01-programar-vs-aprender
+- cite: Goodfellow et al. (2016)
+  ref: Goodfellow, I., Bengio, Y. y Courville, A. (2016). Deep Learning, cap. 1.2.1. MIT Press.
+  url: https://www.deeplearningbook.org/contents/intro.html
+  episodios:
+  - mito-redes-como-cerebro
+- cite: Goodfellow et al. (2016)
+  ref: 'Goodfellow, I., Bengio, Y. y Courville, A. (2016). Deep Learning, cap. 1: Introduction (fig. 1.4). MIT Press.'
+  url: https://www.deeplearningbook.org
+  episodios:
+  - dl-01-programar-vs-aprender
+- cite: Goodfellow et al. (2016)
+  ref: 'Goodfellow, I., Bengio, Y. y Courville, A. (2016). Deep Learning, cap. 2: Linear Algebra (§2.2, §2.5 ec. 2.34, §2.6). MIT Press.'
+  url: https://www.deeplearningbook.org/contents/linear_algebra.html
+  episodios:
+  - mate-producto-punto
+- cite: Goodfellow et al. (2016)
+  ref: 'Goodfellow, I., Bengio, Y. y Courville, A. (2016). Deep Learning, cap. 6: Deep Feedforward Networks. MIT Press.'
+  url: https://www.deeplearningbook.org/contents/mlp.html
+  episodios:
+  - dl-02-neurona-artificial
+- cite: IEEE Computer Society
+  ref: IEEE Computer Society. Walter Pitts. Computer Pioneers.
+  url: https://history.computer.org/pioneers/pitts.html
+  episodios:
+  - historia-1943-neurona-mcculloch-pitts
+- cite: Lillicrap et al. (2020)
+  ref: Lillicrap, T. P., Santoro, A., Marris, L., Akerman, C. J. y Hinton, G. (2020). Backpropagation and the brain. Nature Reviews Neuroscience, 21, 335–346.
+  url: https://doi.org/10.1038/s41583-020-0277-3
+  episodios:
+  - mito-redes-como-cerebro
+- cite: McCulloch y Pitts (1943)
+  ref: McCulloch, W. S. y Pitts, W. (1943). A logical calculus of the ideas immanent in nervous activity. Bulletin of Mathematical Biophysics, 5(4), 115–133.
+  url: https://doi.org/10.1007/BF02478259
+  episodios:
+  - dl-02-neurona-artificial
+  - historia-1943-neurona-mcculloch-pitts
+- cite: Mitchell (1997)
+  ref: Mitchell, T. M. (1997). Machine Learning, cap. 1. McGraw-Hill.
+  episodios:
+  - dl-01-programar-vs-aprender
+- cite: Penn Today (2021)
+  ref: Penn Today (2021). The world’s first general purpose computer turns 75. University of Pennsylvania.
+  url: https://penntoday.upenn.edu/news/worlds-first-general-purpose-computer-turns-75
+  episodios:
+  - historia-1943-neurona-mcculloch-pitts
+- cite: Piccinini (2004)
+  ref: 'Piccinini, G. (2004). The first computational theory of mind and brain: A close look at McCulloch and Pitts’s “Logical calculus of ideas immanent in nervous activity”. Synthese, 141(2), 175–215.'
+  url: https://doi.org/10.1023/B:SYNT.0000043018.52445.3e
+  episodios:
+  - historia-1943-neurona-mcculloch-pitts
+- cite: Ramón y Cajal (1899)
+  ref: Ramón y Cajal, S. (1899). Comparative study of the sensory areas of the human cortex. Clark University. Dibujo de corteza humana teñida con Golgi (dominio público, Wikimedia Commons).
+  url: https://commons.wikimedia.org/wiki/File:Cajal_cortex_drawings.png
+  episodios:
+  - mito-redes-como-cerebro
+- cite: Strang (2016)
+  ref: Strang, G. (2016). Introduction to Linear Algebra (5.ª ed.), §1.2 Lengths and Dot Products. Wellesley-Cambridge Press.
+  url: https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html
+  episodios:
+  - mate-producto-punto
+- cite: von Neumann (1945)
+  ref: von Neumann, J. (1945). First draft of a report on the EDVAC. Reimpreso en IEEE Annals of the History of Computing, 15(4), 27–75 (1993), ed. M. D. Godfrey.
+  url: https://doi.org/10.1109/85.238389
+  episodios:
+  - historia-1943-neurona-mcculloch-pitts

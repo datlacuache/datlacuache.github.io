@@ -1,0 +1,50 @@
+---
+title: IA en 60 s
+body_class: inicio
+---
+{%- assign recientes = site.episodios | sort: "date" | reverse -%}
+{%- assign ultimo = recientes | first -%}
+{%- assign serie = site.series | first -%}
+
+<section class="hero">
+  <div class="hero__texto">
+    <p class="kicker">$ datlacuache<span class="cursor" aria-hidden="true"></span></p>
+    <h1>La inteligencia artificial, un <span class="marker">concepto</span> a la vez.</h1>
+    <p class="hero__sub">Reels de menos de un minuto sobre IA, deep learning y ciencia de datos. Con la mate justa y siempre con fuentes reales.</p>
+    <div class="botones">
+      {% if serie %}<a class="boton boton--lleno" href="{{ serie.url | relative_url }}">Ver la serie</a>{% endif %}
+      <a class="boton" href="{{ '/fuentes/' | relative_url }}">Las fuentes</a>
+    </div>
+  </div>
+  {% if ultimo %}
+  <div class="hero__video">
+    <p class="kicker">lo más reciente</p>
+    {% include short.html ep=ultimo %}
+    <a class="hero__ultimo" href="{{ ultimo.url | relative_url }}">{{ ultimo.title }} →</a>
+  </div>
+  {% endif %}
+</section>
+
+{% if recientes.size > 1 %}
+<section>
+  <div class="seccion__cabeza">
+    <h2 class="kicker">episodios recientes</h2>
+    {% if serie %}<a class="kicker" href="{{ serie.url | relative_url }}">todos →</a>{% endif %}
+  </div>
+  <div class="rejilla">
+    {% for ep in recientes offset: 1 limit: 6 %}{% include ep-card.html ep=ep %}{% endfor %}
+  </div>
+</section>
+{% endif %}
+
+<section class="principios">
+  <div><h2 class="kicker">una idea por video</h2><p>Sesenta segundos para entender una sola cosa bien, no diez a medias.</p></div>
+  <div><h2 class="kicker">nada sin fuente</h2><p>Cada episodio cita artículos y libros verificados. Aquí están completos, con enlace.</p></div>
+  <div><h2 class="kicker">paso a paso</h2><p>De una neurona artificial a los modelos que usas hoy, en orden.</p></div>
+</section>
+
+<section class="seguir">
+  <p class="kicker">sígueme</p>
+  <p class="seguir__texto">Conceptos nuevos cada semana, en tu red favorita.</p>
+  {% include redes.html %}
+</section>

@@ -1,0 +1,23 @@
+---
+# Las variables salen de _data/tokens.json (copia de brand/tokens.json; la escribe `dtc web`).
+---
+{%- assign c = site.data.tokens.colors -%}
+{%- assign f = site.data.tokens.fonts -%}
+:root {
+  --bg: {{ c.bg }};
+  --bg-raised: {{ c.bgRaised }};
+  --bg-inset: {{ c.bgInset }};
+  --text: {{ c.text }};
+  --text-dim: {{ c.textDim }};
+  --text-faint: {{ c.textFaint }};
+  --rule: {{ c.rule }};
+  --signal: {{ c.signal }};
+  --accent: {{ c.accent }};
+  --mono: "{{ f.mono }}", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --sans: "{{ f.sans }}", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --marker: "{{ f.marker }}", cursive;
+  --grid: {{ site.data.tokens.grid.size }}px;
+  --grid-alpha: {{ site.data.tokens.grid.opacity }};
+}
+
+@import "base", "componentes", "paginas";

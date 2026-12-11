@@ -1,0 +1,8 @@
+<footer class="pie wrap">
+  <div class="pie__marca">
+    <img src="{{ '/assets/logo/tlacuache.svg' | relative_url }}" alt="" width="32" height="26">
+    <span>{{ site.handle }}</span><span class="cursor" aria-hidden="true"></span>
+  </div>
+  {% include redes.html %}
+  <p class="pie__nota">Un concepto a la vez, con fuentes. © {{ site.time | date: "%Y" }} datlacuache</p>
+</footer>

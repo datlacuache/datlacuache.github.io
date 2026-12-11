@@ -1,0 +1,12 @@
+<header class="nav wrap">
+  <a class="nav__marca" href="{{ '/' | relative_url }}" aria-label="datlacuache, inicio">
+    <img src="{{ '/assets/logo/tlacuache.svg' | relative_url }}" alt="" width="40" height="33">
+    <span>datlacuache</span>
+  </a>
+  <nav aria-label="Principal">
+    {% assign serie = site.series | first %}
+    {% if serie %}<a href="{{ serie.url | relative_url }}"{% if page.url == serie.url or page.serie == serie.slug %} aria-current="page"{% endif %}>serie</a>{% endif %}
+    <a href="{{ '/fuentes/' | relative_url }}"{% if page.url == '/fuentes/' %} aria-current="page"{% endif %}>fuentes</a>
+    <a href="{{ '/acerca/' | relative_url }}"{% if page.url == '/acerca/' %} aria-current="page"{% endif %}>acerca</a>
+  </nav>
+</header>

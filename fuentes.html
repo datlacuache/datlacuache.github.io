@@ -1,0 +1,26 @@
+---
+title: Fuentes
+description: Todas las referencias citadas en los episodios de datlacuache, completas y con enlace.
+permalink: /fuentes/
+---
+<header class="cabeza">
+  <p class="kicker">biblioteca · {{ site.data.fuentes | size }} referencias</p>
+  <h1>Fuentes</h1>
+  <p class="cabeza__sub">Todo lo que se cita en los videos, verificado y completo. Si quieres profundizar, empieza aquí.</p>
+  <label class="filtro">
+    <span class="kicker">filtrar</span>
+    <input type="search" data-filtro="#lista-fuentes" placeholder="autor, año, tema…" autocomplete="off">
+  </label>
+</header>
+
+<ol class="fuentes fuentes--biblio" id="lista-fuentes">
+  {% for r in site.data.fuentes %}
+  <li>
+    {% include ref.html r=r %}
+    <span class="fuentes__eps">citada en:
+      {% for slug in r.episodios %}{% assign ep = site.episodios | where: "slug", slug | first %}{% if ep %}<a href="{{ ep.url | relative_url }}">{{ ep.title }}</a>{% unless forloop.last %} · {% endunless %}{% endif %}{% endfor %}
+    </span>
+  </li>
+  {% endfor %}
+</ol>
+<p class="vacio" hidden>Nada coincide con ese filtro.</p>

@@ -1,0 +1,2 @@
+{%- assign r = include.r -%}
+<span class="ref">{{ r.ref }}</span>{% if r.url %} <a class="ref__url" href="{{ r.url }}" rel="noopener">{{ r.url | remove: "https://" | remove: "http://" | remove: "www." | truncate: 60 }}</a>{% endif %}

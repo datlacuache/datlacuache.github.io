@@ -1,0 +1,7 @@
+{%- assign ep = include.ep -%}
+<a class="tarjeta" href="{{ ep.url | relative_url }}">
+  {% if ep.image %}<img class="tarjeta__img" src="{{ ep.image | relative_url }}" alt="" loading="lazy" width="540" height="960">{% endif %}
+  <span class="kicker">{{ ep.kicker }}</span>
+  <span class="tarjeta__titulo">{{ ep.title }}</span>
+  {% if include.gancho and ep.gancho %}<span class="tarjeta__gancho">{{ ep.gancho }}</span>{% endif %}
+</a>

@@ -1,0 +1,34 @@
+---
+layout: default
+---
+{%- assign eps = site.episodios | where: "serie", page.slug | sort: "number" -%}
+<header class="cabeza">
+  <p class="kicker">serie · {{ eps | size }} episodios publicados</p>
+  <h1>{{ page.title }}</h1>
+  {% if page.audience %}<p class="cabeza__sub">Para quien: {{ page.audience }}.</p>{% endif %}
+</header>
+
+<ol class="lista">
+  {% for ep in eps %}
+  <li>
+    <a class="fila" href="{{ ep.url | relative_url }}">
+      <span class="fila__n">{{ ep.number | prepend: "00" | slice: -2, 2 }}</span>
+      <span class="fila__cuerpo">
+        <span class="kicker">{{ ep.kicker }}</span>
+        <span class="fila__titulo">{{ ep.title }}</span>
+        {% if ep.gancho %}<span class="fila__gancho">{{ ep.gancho }}</span>{% endif %}
+      </span>
+      <span class="fila__fecha">{% include fecha.html d=ep.date %}</span>
+    </a>
+  </li>
+  {% endfor %}
+</ol>
+
+{% if page.formatos %}
+<section class="formatos">
+  <h2 class="kicker">los formatos</h2>
+  <dl>
+    {% for f in page.formatos %}<div><dt>{{ f[1].kicker | split: " · " | first }}</dt><dd>{{ f[1].desc }}</dd></div>{% endfor %}
+  </dl>
+</section>
+{% endif %}

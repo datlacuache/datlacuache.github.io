@@ -1,0 +1,11 @@
+{%- assign ep = include.ep -%}
+{% if ep.youtube_id %}
+<button class="short" type="button" data-yt="{{ ep.youtube_id }}" aria-label="Reproducir «{{ ep.title }}»">
+  {% if ep.image %}<img src="{{ ep.image | relative_url }}" alt="" width="540" height="960">{% endif %}
+  <span class="short__play" aria-hidden="true"></span>
+</button>
+{% elsif ep.image %}
+<figure class="short"><img src="{{ ep.image | relative_url }}" alt="Portada de «{{ ep.title }}»" width="540" height="960"></figure>
+{% else %}
+<figure class="short short--vacio"><span class="kicker">{{ ep.kicker }}</span><span>{{ ep.title }}</span></figure>
+{% endif %}

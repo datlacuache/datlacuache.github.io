@@ -1,0 +1,21 @@
+---
+title: Enlaces
+permalink: /links/
+sin_nav: true
+body_class: links
+sitemap: false
+---
+{%- assign ultimo = site.episodios | sort: "date" | last -%}
+{%- assign serie = site.series | first -%}
+<div class="links__caja">
+  <img class="links__avatar" src="{{ '/assets/logo/avatar.png' | relative_url }}" alt="" width="96" height="96">
+  <h1>{{ site.handle }}<span class="cursor" aria-hidden="true"></span></h1>
+  <p>IA y ciencia de datos explicadas en 60 s. Un concepto a la vez, con fuentes reales.</p>
+  <ul class="links__lista">
+    {% if ultimo %}<li><a class="boton boton--lleno" href="{{ ultimo.url | relative_url }}"><span class="kicker">nuevo</span>{{ ultimo.title }}</a></li>{% endif %}
+    {% if serie %}<li><a class="boton" href="{{ serie.url | relative_url }}">Serie: {{ serie.title }}</a></li>{% endif %}
+    <li><a class="boton" href="{{ '/fuentes/' | relative_url }}">Las fuentes de cada video</a></li>
+    {% for r in site.redes %}<li><a class="boton" href="{{ r.url }}" rel="me noopener">{{ r.nombre }}</a></li>{% endfor %}
+  </ul>
+  <a class="kicker" href="{{ '/' | relative_url }}">datlacuache.com</a>
+</div>

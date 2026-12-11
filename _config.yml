@@ -1,0 +1,79 @@
+# datlacuache.com — sitio de divulgación (Jekyll, build nativo de GitHub Pages)
+#
+# El contenido de episodios y series NO se edita aquí: lo genera `uv run dtc web` en el repo de
+# los reels (../datlacuache) dentro de _episodios/, _series/, _data/ y assets/img/ep/.
+# Local:  bundle install && bundle exec jekyll serve
+
+title: datlacuache
+tagline: IA en 60 s
+description: >-
+  Inteligencia artificial, deep learning y ciencia de datos explicados en menos de un minuto,
+  un concepto a la vez, con mate y fuentes reales.
+lang: es_MX
+locale: es_MX
+url: https://datlacuache.com
+baseurl: ""
+timezone: America/Mexico_City
+permalink: pretty
+
+logo: /assets/logo/avatar.png
+handle: "@datlacuache"
+
+# Perfiles (clave = la de `publicado:` en series.yaml). Verifica las URL antes de publicar.
+redes:
+  - clave: youtube
+    nombre: YouTube
+    url: https://www.youtube.com/@datlacuache
+  - clave: instagram
+    nombre: Instagram
+    url: https://www.instagram.com/datlacuache/
+  - clave: tiktok
+    nombre: TikTok
+    url: https://www.tiktok.com/@datlacuache
+  - clave: facebook
+    nombre: Facebook
+    url: https://www.facebook.com/profile.php?id=61596713023846
+
+social:
+  name: datlacuache
+  links:
+    - https://www.youtube.com/@datlacuache
+    - https://www.instagram.com/datlacuache/
+    - https://www.tiktok.com/@datlacuache
+    - https://www.facebook.com/profile.php?id=61596713023846
+
+collections:
+  episodios:
+    output: true
+    permalink: /ep/:name/
+  series:
+    output: true
+    permalink: /serie/:name/
+
+defaults:
+  - scope: { path: "", type: episodios }
+    values: { layout: episodio }
+  - scope: { path: "", type: series }
+    values: { layout: serie }
+  - scope: { path: "" }
+    values: { layout: default }
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+
+feed:
+  collections:
+    episodios:
+      path: /feed/episodios.xml
+
+sass:
+  style: compressed
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - LICENSE
+  - vendor
