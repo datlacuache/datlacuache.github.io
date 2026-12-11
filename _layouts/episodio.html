@@ -8,13 +8,12 @@ layout: default
 <article class="ep">
   <div class="ep__video">
     {% include short.html ep=page %}
-    <p class="kicker ver-en__titulo">{% if page.links %}míralo en{% else %}sígueme en{% endif %}</p>
+    <p class="kicker ver-en__titulo">míralo en</p>
     <ul class="ver-en">
-      {%- comment -%} enlace a la publicación si está registrada; si no, al perfil {%- endcomment -%}
+      {%- comment -%} la publicación si está registrada (↗); si no, el perfil de esa red {%- endcomment -%}
       {% for r in site.redes %}
         {% assign url = page.links[r.clave] %}
-        {% if url %}<li><a href="{{ url }}" rel="noopener">{{ r.nombre }} ↗</a></li>
-        {% elsif page.links == nil %}<li><a href="{{ r.url }}" rel="noopener">{{ r.nombre }}</a></li>{% endif %}
+        <li><a href="{{ url | default: r.url }}" rel="noopener">{{ r.nombre }}{% if url %} ↗{% endif %}</a></li>
       {% endfor %}
     </ul>
   </div>
