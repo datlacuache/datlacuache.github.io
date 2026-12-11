@@ -17,7 +17,7 @@ El tlacuache es nuestro: un animal que se adapta a todo, curioso y nocturno, que
 ## Cómo se hace un video
 
 1. **Una sola idea.** Si no cabe en 60 segundos, se divide en dos episodios.
-2. **Fuentes antes que guion.** Cada afirmación se respalda con un artículo o un libro, y cada referencia se verifica antes de escribir. Las encuentras al final del video, en la descripción y aquí, completas.
+2. **Fuentes antes que guión.** Cada afirmación se respalda con un artículo o un libro, y cada referencia se verifica antes de escribir. Las encuentras al final del video, en la descripción y aquí, completas.
 3. **Animación a la medida.** Las visualizaciones se programan con [Manim](https://www.manim.community/) y [Remotion](https://www.remotion.dev/), sincronizadas con la narración.
 4. **Voz sintética.** La narración usa una voz generada por computadora, diseñada para el canal.
 
