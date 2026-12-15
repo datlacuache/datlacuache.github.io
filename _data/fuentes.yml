@@ -30,6 +30,7 @@
   episodios:
   - dl-02-neurona-artificial
   - dl-03-voy-al-cine
+  - dl-04-perceptron-xor
 - cite: IEEE Computer Society
   ref: IEEE Computer Society. Walter Pitts. Computer Pioneers.
   url: https://history.computer.org/pioneers/pitts.html
@@ -65,6 +66,11 @@
   url: https://commons.wikimedia.org/wiki/File:Cajal_cortex_drawings.png
   episodios:
   - mito-redes-como-cerebro
+- cite: Rosenblatt (1958)
+  ref: 'Rosenblatt, F. (1958). The perceptron: a probabilistic model for information storage and organization in the brain. Psychological Review, 65(6), 386–408.'
+  url: https://doi.org/10.1037/h0042519
+  episodios:
+  - dl-04-perceptron-xor
 - cite: Strang (2016)
   ref: Strang, G. (2016). Introduction to Linear Algebra (5.ª ed.), §1.2 Lengths and Dot Products. Wellesley-Cambridge Press.
   url: https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html

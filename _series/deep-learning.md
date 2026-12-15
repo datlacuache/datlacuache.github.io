@@ -28,5 +28,5 @@ formatos:
   persona:
     kicker: personas de la IA
     desc: quién está detrás de las ideas
-publicados: 6
+publicados: 7
 ---

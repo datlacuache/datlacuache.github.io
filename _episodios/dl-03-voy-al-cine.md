@@ -20,6 +20,7 @@ fuentes:
   ref: 'Goodfellow, I., Bengio, Y. y Courville, A. (2016). Deep Learning, cap. 6: Deep Feedforward Networks. MIT Press.'
   url: https://www.deeplearningbook.org/contents/mlp.html
 anterior: historia-1943-neurona-mcculloch-pitts
+siguiente: dl-04-perceptron-xor
 ---
 
 Tres preguntas, tres pesos y un número: ¿vas al cine o no?
