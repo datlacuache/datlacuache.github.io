@@ -23,6 +23,7 @@ fuentes:
   ref: 'Goodfellow, I., Bengio, Y. y Courville, A. (2016). Deep Learning, cap. 1 (Introduction, 1.2.1) y cap. 6.1 (Example: Learning XOR). MIT Press.'
   url: https://www.deeplearningbook.org/contents/mlp.html
 anterior: dl-03-voy-al-cine
+siguiente: historia-1958-1969-auge-y-caida-perceptron
 ---
 
 ¿Puedes separar cuatro puntos con una sola recta?

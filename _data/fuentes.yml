@@ -31,11 +31,17 @@
   - dl-02-neurona-artificial
   - dl-03-voy-al-cine
   - dl-04-perceptron-xor
+  - dl-05-mlp-resuelve-xor
 - cite: IEEE Computer Society
   ref: IEEE Computer Society. Walter Pitts. Computer Pioneers.
   url: https://history.computer.org/pioneers/pitts.html
   episodios:
   - historia-1943-neurona-mcculloch-pitts
+- cite: Cornell Chronicle (2019)
+  ref: Lefkowitz, M. (2019). Professor’s perceptron paved the way for AI – 60 years too soon. Cornell Chronicle, 25 de septiembre de 2019.
+  url: https://news.cornell.edu/stories/2019/09/professors-perceptron-paved-way-ai-60-years-too-soon
+  episodios:
+  - historia-1958-1969-auge-y-caida-perceptron
 - cite: Lillicrap et al. (2020)
   ref: Lillicrap, T. P., Santoro, A., Marris, L., Akerman, C. J. y Hinton, G. (2020). Backpropagation and the brain. Nature Reviews Neuroscience, 21, 335–346.
   url: https://doi.org/10.1038/s41583-020-0277-3
@@ -47,10 +53,29 @@
   episodios:
   - dl-02-neurona-artificial
   - historia-1943-neurona-mcculloch-pitts
+- cite: Minsky y Papert (1969)
+  ref: 'Minsky, M. y Papert, S. (1969). Perceptrons: An Introduction to Computational Geometry. MIT Press.'
+  episodios:
+  - historia-1958-1969-auge-y-caida-perceptron
+- cite: Mitchell (2021)
+  ref: Mitchell, M. (2021). Why AI is Harder Than We Think. arXiv:2104.12871.
+  url: https://arxiv.org/abs/2104.12871
+  episodios:
+  - historia-1958-1969-auge-y-caida-perceptron
 - cite: Mitchell (1997)
   ref: Mitchell, T. M. (1997). Machine Learning, cap. 1. McGraw-Hill.
   episodios:
   - dl-01-programar-vs-aprender
+- cite: New York Times (1958)
+  ref: 'New Navy Device Learns By Doing: Psychologist Shows Embryo of Computer Designed to Read and Grow Wiser. The New York Times, 8 de julio de 1958.'
+  url: https://www.nytimes.com/1958/07/08/archives/new-navy-device-learns-by-doing-psychologist-shows-embryo-of-computer.html
+  episodios:
+  - historia-1958-1969-auge-y-caida-perceptron
+- cite: Olazaran (1996)
+  ref: Olazaran, M. (1996). A Sociological Study of the Official History of the Perceptrons Controversy. Social Studies of Science, 26(3), 611–659.
+  url: https://doi.org/10.1177/030631296026003005
+  episodios:
+  - historia-1958-1969-auge-y-caida-perceptron
 - cite: Penn Today (2021)
   ref: Penn Today (2021). The world’s first general purpose computer turns 75. University of Pennsylvania.
   url: https://penntoday.upenn.edu/news/worlds-first-general-purpose-computer-turns-75
@@ -71,6 +96,12 @@
   url: https://doi.org/10.1037/h0042519
   episodios:
   - dl-04-perceptron-xor
+  - historia-1958-1969-auge-y-caida-perceptron
+- cite: Rumelhart et al. (1986)
+  ref: Rumelhart, D. E., Hinton, G. E. y Williams, R. J. (1986). Learning representations by back-propagating errors. Nature, 323, 533–536.
+  url: https://doi.org/10.1038/323533a0
+  episodios:
+  - dl-05-mlp-resuelve-xor
 - cite: Strang (2016)
   ref: Strang, G. (2016). Introduction to Linear Algebra (5.ª ed.), §1.2 Lengths and Dot Products. Wellesley-Cambridge Press.
   url: https://math.mit.edu/~gs/linearalgebra/ila5/indexila5.html
