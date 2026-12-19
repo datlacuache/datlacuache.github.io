@@ -28,11 +28,17 @@ body_class: inicio
 {% if recientes.size > 1 %}
 <section>
   <div class="seccion__cabeza">
-    <h2 class="kicker">episodios recientes</h2>
-    {% if serie %}<a class="kicker" href="{{ serie.url | relative_url }}">todos →</a>{% endif %}
+    <h2 class="kicker" id="recientes">episodios recientes</h2>
+    <div class="seccion__acciones">
+      <span class="flechas" data-carril="#carril-recientes" hidden>
+        <button type="button" data-dir="-1" aria-label="Episodios anteriores en la fila">←</button>
+        <button type="button" data-dir="1" aria-label="Más episodios en la fila">→</button>
+      </span>
+      {% if serie %}<a class="kicker" href="{{ serie.url | relative_url }}">ver todos</a>{% endif %}
+    </div>
   </div>
-  <div class="rejilla">
-    {% for ep in recientes offset: 1 limit: 6 %}{% include ep-card.html ep=ep %}{% endfor %}
+  <div class="carril" id="carril-recientes" role="region" aria-labelledby="recientes" tabindex="0">
+    {% for ep in recientes offset: 1 limit: 10 %}{% include ep-card.html ep=ep %}{% endfor %}
   </div>
 </section>
 {% endif %}

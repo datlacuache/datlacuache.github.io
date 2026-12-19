@@ -31,3 +31,24 @@ document.querySelectorAll("input[data-filtro]").forEach((input) => {
     if (vacio) vacio.hidden = n > 0;
   });
 });
+
+// Flechas de las filas deslizables: solo aparecen si hay algo que deslizar.
+document.querySelectorAll(".flechas[data-carril]").forEach((flechas) => {
+  const carril = document.querySelector(flechas.dataset.carril);
+  if (!carril) return;
+  const [izq, der] = flechas.querySelectorAll("button");
+  const estado = () => {
+    const max = carril.scrollWidth - carril.clientWidth;
+    flechas.hidden = max <= 4;
+    izq.disabled = carril.scrollLeft <= 4;
+    der.disabled = carril.scrollLeft >= max - 4;
+  };
+  const suave = !matchMedia("(prefers-reduced-motion: reduce)").matches;
+  flechas.addEventListener("click", (e) => {
+    const b = e.target.closest("button");
+    if (b) carril.scrollBy({ left: b.dataset.dir * carril.clientWidth * 0.8, behavior: suave ? "smooth" : "auto" });
+  });
+  carril.addEventListener("scroll", estado, { passive: true });
+  addEventListener("resize", estado);
+  estado();
+});

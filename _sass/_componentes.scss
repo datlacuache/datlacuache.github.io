@@ -107,7 +107,33 @@ button.short:hover .short__play { transform: scale(1.06); border-color: var(--si
 .short--vacio { display: flex; flex-direction: column; justify-content: center; padding: 24px; font-weight: 600; }
 
 // tarjetas de episodio
-.rejilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 24px; }
+// una fila que se desliza; el ancho fijo deja siempre una tarjeta a medias (se nota que hay más)
+.carril {
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x proximity;
+  scroll-padding: 4px;
+  margin: 0 -4px;
+  padding: 4px 4px 18px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--text-faint) transparent;
+}
+.carril .tarjeta { flex: 0 0 210px; scroll-snap-align: start; }
+.flechas { display: inline-flex; gap: 6px; }
+.flechas[hidden] { display: none; }
+.flechas button {
+  width: 34px;
+  height: 34px;
+  border: 1px solid var(--rule);
+  background: var(--bg-raised);
+  color: var(--text);
+  font-family: var(--mono);
+  cursor: pointer;
+}
+.flechas button:hover:not(:disabled) { border-color: var(--text-dim); }
+.flechas button:disabled { color: var(--text-faint); cursor: default; }
 .tarjeta { display: flex; flex-direction: column; text-decoration: none; color: var(--text); }
 .tarjeta__img { aspect-ratio: 9 / 16; object-fit: cover; border: 1px solid var(--rule); margin-bottom: 12px; transition: border-color 0.15s; }
 .tarjeta:hover .tarjeta__img { border-color: var(--text-dim); }
